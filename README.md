@@ -17,7 +17,7 @@ TurtleBot3 Burger에 직접 제작한 AED 트레일러를 결합하고, ROS 2 ·
 <tr><th align="center">로봇 v1 주행</th><th align="center">로봇 v2 주행</th><th align="center">관제 대시보드</th></tr>
 </thead>
 <tbody><tr><td align="center"><img src="docs/images/robot_v1_driving.gif" alt="로봇 v1 주행" width="100%" /></td><td align="center"><img src="docs/images/robot_v2_driving.gif" alt="로봇 v2 주행" width="100%" /></td><td align="center"><img src="docs/images/dashboard_demo.gif" alt="대시보드 운영" width="100%" /></td></tr></tbody>
-<tbody><tr><td align="center" colspan="3"><a href="https://youtu.be/LvjSWNIIyA8">▶ 전체 시연 영상</a></td></tr></tbody>
+<tbody><tr><td align="center" colspan="3"><a href="https://youtu.be/JYsiQWeTGZc">▶ 전체 시연 영상</a></td></tr></tbody>
 </table>
 
 ---
